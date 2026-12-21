@@ -1,0 +1,33 @@
+{
+ "n": 3259,
+ "name": "Tailoring Quote Builder",
+ "function": "builds an honest tailoring quote from materials, bench time and margin",
+ "palette": "#34d399",
+ "layout": "grid",
+ "port": 32590,
+ "defaults": [
+  168.0,
+  5.33,
+  35.0,
+  30.0
+ ],
+ "result": [
+  460.92,
+  186.55,
+  354.55,
+  230.46
+ ],
+ "inputs": [
+  "Material cost",
+  "Bench hours",
+  "Hourly rate",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Quote total",
+  "Labour",
+  "Subtotal before margin",
+  "50% deposit"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 98 #34d39950 60 78 34 104 18\" stroke=\"#34d399\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"98\" cy=\"24\" r=\"9\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"5\"/></svg>"
+}
