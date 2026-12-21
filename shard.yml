@@ -1,0 +1,10 @@
+name: ara3259
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tailoring Quote Builder — builds an honest tailoring quote from materials, bench time and margin (ARA 3259, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3259:
+    main: src/main.cr
